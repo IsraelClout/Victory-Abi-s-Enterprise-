@@ -12,6 +12,10 @@ The product dialog lets visitors browse photos and enter their quantity, contact
 
 The selling price was not provided, so the site displays “Price on request.” Update the price in `index.html` when confirmed.
 
+## Architecture
+
+See [Application architecture](docs/architecture.md) for the system overview, data flows and deployment decisions.
+
 ## Hosting
 
 Deploy the contents of this repository to any static website host. No build step is required.
