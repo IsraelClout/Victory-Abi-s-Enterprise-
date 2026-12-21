@@ -39,29 +39,44 @@
     <nav id="navigation" aria-label="Main navigation">
       <a href="#home" class="nav-link active">Home</a>
       <a href="#tea" class="nav-link">Our tea</a>
-      <a href="#shop" class="nav-link">Shop</a>
+      <a href="#shop" class="nav-link">Clothing</a>
       <a href="#contact" class="nav-link">Contact</a>
       <a class="header-call" href="tel:+233546506050"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c0 1-1 2-2 2C10 20 4 14 3 5c0-1 1-2 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> Call us</a>
     </nav>
   </div>
 </header>
 <main>
-<section class="hero" id="home" aria-labelledby="hero-title">
-  <div class="hero-photo" role="img" aria-label="A spoonful of Ginseng Five Treasures Tea over a glass of tea"></div>
-  <div class="hero-shade"></div>
-  <div class="hero-content wrap">
-    <div class="eyebrow light"><span></span> FEATURED HERBAL TEA</div>
-    <h1 id="hero-title">Ginseng Five<br><em>Treasures Tea</em></h1>
-    <p>Explore our rich botanical tea blend, available from Victory Abi’s Enterprise in Accra.</p>
-    <div class="hero-actions">
-      <button class="button gold order-open" data-product="tea">View product &amp; order <span aria-hidden="true">↗</span></button>
-      <a class="button outline" href="#tea">Explore the tea <span aria-hidden="true">↓</span></a>
+<section class="storefront" id="home" aria-labelledby="home-title">
+  <div class="wrap">
+    <div class="storefront-intro">
+      <div><div class="eyebrow light"><span></span> VICTORY ABI’S ENTERPRISE</div>
+        <h1 id="home-title">Shop tea <em>&amp; clothing</em></h1></div>
+      <p>Explore our collections for retail and wholesale orders in Accra.</p>
     </div>
-    <div class="hero-location"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg> Nanakrom Last Stop, Accra</div>
+    <div class="collection-grid">
+      <a class="collection-card collection-tea" href="#tea-guide" aria-labelledby="tea-collection-title">
+        <div class="collection-visual tea-visual" role="img" aria-label="Ginseng Five Treasures Tea"></div>
+        <div class="collection-copy"><span class="collection-index">01 / COLLECTION</span>
+          <h2 id="tea-collection-title">Herbal tea</h2>
+          <p>Ginseng Five Treasures Tea</p>
+          <span class="collection-link">Explore tea <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+      <a class="collection-card collection-fashion" href="#shop" aria-labelledby="fashion-collection-title">
+        <div class="collection-visual fashion-visual">
+          <img class="fashion-main" src="assets/red-dress.jpeg" alt="Red ruffle dress">
+          <img class="fashion-inset" src="assets/polo.jpeg" alt="Mint green polo shirt">
+        </div>
+        <div class="collection-copy"><span class="collection-index">02 / COLLECTION</span>
+          <h2 id="fashion-collection-title">Clothing</h2>
+          <p>Dresses, shirts &amp; footwear</p>
+          <span class="collection-link">Explore styles <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>
+    </div>
   </div>
-  <div class="hero-caption" aria-hidden="true"><span>01</span> Featured blend</div>
 </section>
-<section class="tea-guide" aria-labelledby="guide-title">
+<section class="tea-guide" id="tea-guide" aria-labelledby="guide-title">
   <div class="wrap">
     <div class="eyebrow"><span></span> BEFORE YOUR CUP</div>
     <h2 id="guide-title">Tea information</h2>

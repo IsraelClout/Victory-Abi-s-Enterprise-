@@ -10,7 +10,7 @@
 
 ## Purpose and scope
 
-Help customers discover tea, clothing and footwear and enquire about retail or wholesale orders in Accra. The site presents product photos, tea information and contact options. The seller confirms prices, availability and delivery directly. Online payment and inventory tracking are outside the current scope.
+Help customers discover tea, clothing and footwear and enquire about retail or wholesale orders in Accra. The homepage presents two visual collections, herbal tea and clothing, with footwear included in the clothing catalogue. The site presents product photos, tea information and contact options. The seller confirms prices, availability and delivery directly. Online payment and inventory tracking are outside the current scope.
 
 ## System overview
 

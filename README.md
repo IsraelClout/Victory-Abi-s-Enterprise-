@@ -1,6 +1,6 @@
 # Victory Abi's Enterprise
 
-A responsive static catalogue for Ginseng Five Treasures Tea, clothing and footwear.
+A responsive static catalogue for Ginseng Five Treasures Tea, clothing and footwear. The homepage presents tea and clothing as two collections.
 
 ## Run locally
 
