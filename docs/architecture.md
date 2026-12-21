@@ -4,92 +4,83 @@
 | --- | --- |
 | Project | Victory Abi’s Enterprise website |
 | Owner | Victory Abi’s Enterprise |
-| Version | 1.0 |
+| Version | 1.1 |
 | Date | 20 December 2026 |
 | Status | Current implementation |
 
 ## Purpose and scope
 
-Help prospective customers in Accra discover Ginseng Five Treasures Tea, view its packaging and preparation photos, and contact the business to enquire about an order.
-
-The site provides product information, contact details and a WhatsApp enquiry form. Prices, stock, delivery arrangements and payment are confirmed directly with the seller. The site does not currently provide an online payment or inventory system.
+Help customers discover tea, clothing and footwear and enquire about retail or wholesale orders in Accra. The site presents product photos, tea information and contact options. The seller confirms prices, availability and delivery directly. Online payment and inventory tracking are outside the current scope.
 
 ## System overview
 
 ```text
 Visitor's browser
   ├─ Static HTML, CSS, JavaScript and product images on Vercel
-  ├─ Product gallery and order enquiry dialog
+  ├─ Catalogue filters, product dialog and quantity selection
   └─ WhatsApp link → visitor sends enquiry to the business
 ```
 
 | Component | Responsibility |
 | --- | --- |
-| `index.html` | Page content, product information, contact details, order form and sharing metadata |
-| `styles.css` | Responsive layout, typography, colours and dialog presentation |
-| `site.js` | Navigation, gallery, dialog and WhatsApp enquiry composition |
-| `assets/` | Product photos, brand icon and social preview image |
+| `index.html` | Page content, catalogue cards, tea information and order form |
+| `styles.css` | Responsive layout, typography and dialog presentation |
+| `site.js` | Catalogue data, filters, quantity pricing and WhatsApp enquiry composition |
+| `assets/` | Product photos, brand icon and social preview |
 | GitHub | Source history and connection to Vercel |
-| Vercel | Serves the deployed static website |
+| Vercel | Serves the static website |
 
 ## Technology choices
 
-The site uses plain HTML, CSS and JavaScript. This keeps hosting and maintenance straightforward for a single-product catalogue. WhatsApp handles the final customer conversation. There is no application server, database or build step required by the current site.
+Plain HTML, CSS and JavaScript keep the catalogue straightforward to maintain. WhatsApp handles the final conversation. The current site requires no application server or database.
 
 ## Data model
 
-| Data | Where it lives | Notes |
+| Data | Location | Notes |
 | --- | --- | --- |
-| Product name, description and photos | Repository files | Updated when the business supplies changes |
-| Business phone and location | HTML and JavaScript | Public contact information |
-| Quantity, name, phone, delivery location and message | Browser form | Included in the WhatsApp message when the visitor chooses to send it |
+| Product names, descriptions, photos and prices | `site.js`, `index.html`, `assets/` | Retail and wholesale totals are keyed by quantity. Missing prices display on request. |
+| Business contact | HTML and JavaScript | Public business phone and location |
+| Quantity, order type, name, phone, delivery location and message | Browser form | Included in the WhatsApp enquiry when the visitor sends it |
 
-The site does not store enquiry submissions in a database. Handling and retention of messages after sending depend on the business and WhatsApp.
+The site does not store submissions in a database. Message handling after sending depends on the business and WhatsApp.
 
 ## Key flows
 
-### Browse the product
+### Browse products
 
-1. The visitor opens the home page and views the featured tea.
-2. They open the product dialog or browse the photo gallery.
-3. They use the arrows, thumbnails or touch gestures to view product photos.
+1. View the tea information and product photos.
+2. Open the clothing and footwear catalogue and filter by category.
+3. Select a product to view its details and available photos.
 
 ### Enquire about an order
 
-1. The visitor opens the product dialog and enters quantity, name, phone and delivery location, with an optional message.
-2. The browser validates required fields and prepares a WhatsApp message.
-3. The visitor sends the message in WhatsApp to the business.
-4. The seller confirms price, availability and delivery directly with the visitor.
-
-### Contact the business
-
-1. The visitor selects the call or WhatsApp link.
-2. Their device opens the relevant calling or messaging service.
+1. Select retail or wholesale and a quantity.
+2. View the configured total for that quantity, or the price-on-request message.
+3. Enter contact and delivery details and open WhatsApp.
+4. Send the enquiry and confirm the order with the seller.
 
 ## Interfaces
 
-The site uses standard telephone links and WhatsApp click-to-chat links. The order enquiry is encoded into the WhatsApp message. There is no custom API endpoint.
+Telephone and WhatsApp click-to-chat links provide contact and ordering. No custom API endpoint is used.
 
 ## Hosting and deployment
 
-- Source repository — [Victory-Abi-s-Enterprise-](https://github.com/IsraelClout/Victory-Abi-s-Enterprise-)
-- Production site — [victory-abis-enterprise.vercel.app](https://victory-abis-enterprise.vercel.app/)
-- Vercel is connected to the repository's `main` branch. Changes pushed to that branch trigger deployment.
-- Preview changes locally by opening `index.html` or serving the repository with a local HTTP server.
+- [GitHub repository](https://github.com/IsraelClout/Victory-Abi-s-Enterprise-)
+- [Production site](https://victory-abis-enterprise.vercel.app/)
+- Vercel deploys changes pushed to `main`.
+- Open `index.html` locally or serve the folder with an HTTP server for development.
 
-## Quality and operating costs
+## Quality and costs
 
-The page adapts to mobile and desktop layouts. Product images are local assets, and gallery controls support keyboard and touch interaction. Keep images appropriately sized and check page loading and the enquiry flow after major changes.
-
-Hosting and messaging costs depend on the business's chosen services and plans. A monthly budget and expected traffic have not been specified.
+The site adapts to mobile and desktop. Product photos should be kept appropriately sized. Check the catalogue filters, product dialog and enquiry flow after changes. Hosting and messaging costs depend on service plans. Traffic targets and budget have not been specified.
 
 ## Decisions and open questions
 
 | Decision or question | Reason or next action |
 | --- | --- |
-| Static website | Keeps the current catalogue simple to maintain and deploy |
-| WhatsApp enquiries | Lets the seller confirm price and delivery directly |
-| Price on request | A selling price has not been supplied |
-| Future catalogue size | Confirm whether additional products or inventory tracking will be needed |
-| Delivery and payment | Confirm the business's process before adding automated ordering |
-| Traffic and budget | Establish targets if the site grows |
+| Static website | Simple hosting and maintenance for the current catalogue |
+| WhatsApp enquiries | Seller confirms price and delivery directly |
+| Quantity pricing | Add confirmed retail and wholesale totals when supplied |
+| Sizes and colours | Confirm available variants with the seller |
+| Future inventory and payments | Discuss requirements before adding automated ordering |
+| Traffic and budget | Establish targets as the catalogue grows |

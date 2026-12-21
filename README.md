@@ -1,24 +1,26 @@
 # Victory Abi's Enterprise
 
-A responsive, static website featuring Ginseng Five Treasures Tea.
+A responsive static catalogue for Ginseng Five Treasures Tea, clothing and footwear.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve this folder with a local HTTP server.
+Open `index.html` in a browser or serve this folder with a local HTTP server.
 
 ## Orders
 
-The product dialog lets visitors browse photos and enter their quantity, contact number and delivery location. It opens a prefilled WhatsApp message to the business. The visitor sends the message in WhatsApp.
+Visitors can browse products, choose retail or wholesale, select a quantity and prepare a WhatsApp enquiry to the business. They send the message in WhatsApp. Prices and availability are confirmed with the seller.
 
-The selling price was not provided, so the site displays “Price on request.” Update the price in `index.html` when confirmed.
+## Update products and prices
+
+Product names, descriptions, photos and price maps are in the `catalogue` object in `site.js`. Add confirmed numeric totals in Ghana cedis to `retailPrices` or `wholesalePrices`, using the quantity as the key. An absent quantity displays “Price on request.” Update catalogue cards in `index.html` when adding products and place photos in `assets/`.
 
 ## Architecture
 
-See [Application architecture](docs/architecture.md) for the system overview, data flows and deployment decisions.
+See [Application architecture](docs/architecture.md) for components, data flows and deployment decisions.
 
 ## Hosting
 
-Deploy the contents of this repository to any static website host. No build step is required.
+Vercel serves the static site from the GitHub `main` branch. No build step is required.
 
 Business contact 0546506050  
 Location Nanakrom Last Stop, Accra
