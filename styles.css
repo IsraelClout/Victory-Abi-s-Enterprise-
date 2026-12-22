@@ -277,3 +277,14 @@ dialog img { max-height: 72vh; object-fit: contain; margin: auto; }
   .collection-link { font-size: 12px; margin-top: 10px; gap: 5px; }
 }
 @media (prefers-reduced-motion: reduce) { .collection-card { transition: none; } }
+
+/* Keep collection previews compact and give tea information room to grow. */
+.collection-copy { min-width: 0; }
+.tea-guide .guide-grid { align-items: stretch; }
+.tea-guide .guide-card { min-width: 0; height: auto; overflow-wrap: anywhere; }
+.tea-guide .guide-card ul { margin: 12px 0 0; padding-left: 20px; color: var(--muted); }
+.tea-guide .guide-card li + li { margin-top: 10px; }
+.tea-guide .guide-card li strong { color: var(--ink); }
+@media (max-width: 680px) {
+  .tea-guide .guide-grid { grid-template-columns: 1fr; }
+}
