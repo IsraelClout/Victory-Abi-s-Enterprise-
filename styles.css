@@ -1,4 +1,4 @@
-/* Victory Abi’s Enterprise */
+/* Generated using AppDeploy UI skill */
 :root {
   --ink: #302019;
   --deep: #2c1b16;
@@ -287,4 +287,122 @@ dialog img { max-height: 72vh; object-fit: contain; margin: auto; }
 .tea-guide .guide-card li strong { color: var(--ink); }
 @media (max-width: 680px) {
   .tea-guide .guide-grid { grid-template-columns: 1fr; }
+}
+
+
+/* Storefront presentation */
+:root {
+  --ink: #30221b;
+  --deep: #251913;
+  --wine: #39261c;
+  --cream: #f8f4ec;
+  --paper: #fffcf6;
+  --gold: #e9b969;
+  --gold-dark: #875426;
+  --muted: #665649;
+  --line: #dfd2c0;
+  --rust: #80452d;
+}
+body { -webkit-font-smoothing: antialiased; }
+.wrap, .header-inner { width: min(1320px, calc(100% - 112px)); }
+.utility-bar { background: var(--deep); font-size: 12px; }
+.utility-inner { height: 34px !important; }
+.site-header { background: var(--paper); box-shadow: 0 2px 12px rgba(48,34,27,.04); }
+.site-header .header-inner { height: 84px; }
+.brand-mark { border-color: #b99b72; background: #f5ebdb; }
+.brand-name { letter-spacing: -1px; }
+nav { gap: clamp(18px, 2.5vw, 38px); }
+.header-call, .button { border-radius: 6px; }
+.storefront {
+  padding: clamp(38px, 4.7vw, 76px) 0 clamp(42px, 5vw, 80px);
+  background: radial-gradient(ellipse at 90% 0%, #493023 0%, transparent 48%), var(--deep);
+}
+.storefront-intro { align-items: end; margin-bottom: clamp(24px, 3vw, 46px); }
+.storefront-intro h1 { font-size: clamp(46px, 5.8vw, 92px); letter-spacing: -.055em; line-height: 1.02; }
+.storefront-intro p { max-width: 345px; padding-bottom: 5px; line-height: 1.5; }
+.collection-grid { gap: clamp(16px, 2vw, 28px); }
+.collection-card {
+  min-height: clamp(300px, 29vw, 440px);
+  border-radius: 12px;
+  border-color: rgba(235,211,179,.3);
+  box-shadow: 0 10px 30px rgba(0,0,0,.13);
+}
+.collection-copy { width: 56%; padding: clamp(22px, 2.7vw, 42px); }
+.collection-index { font-size: 10px; letter-spacing: 1.8px; }
+.collection-copy h2 { font-size: clamp(32px, 3.7vw, 58px); margin: 10px 0 8px; }
+.collection-copy p { line-height: 1.5; }
+.collection-link { margin-top: 24px; padding-bottom: 5px; }
+.tea-visual { background-size: cover; background-position: 67% center; }
+.tea-visual:after {
+  background: linear-gradient(90deg, #302019 0%, rgba(48,32,25,.97) 24%, rgba(48,32,25,.77) 43%, rgba(48,32,25,.15) 70%, transparent 100%);
+}
+.collection-fashion { background: #f3e7d5; }
+.fashion-visual { width: 46%; }
+.fashion-main { object-position: center 25%; }
+.fashion-inset { border-radius: 8px; }
+.tea-guide, .tea-section, .catalogue-section { padding: clamp(44px, 5.5vw, 84px) 0; }
+.tea-guide { background: #eee4d5; }
+.tea-guide h2 { margin: 12px 0 28px; }
+.guide-grid { gap: clamp(16px, 2vw, 28px); }
+.guide-card {
+  padding: clamp(24px, 3vw, 46px);
+  border-radius: 12px;
+  box-shadow: 0 5px 16px rgba(64,42,26,.04);
+}
+.guide-card h3 { line-height: 1.15; margin: 12px 0; }
+.guide-card p, .tea-guide .guide-card ul { line-height: 1.65; }
+.tea-guide .guide-card li { padding-left: 3px; }
+.tea-guide .guide-card li::marker { color: var(--rust); }
+.tea-guide .guide-card li strong { display: block; }
+.guide-source { margin-top: 18px; }
+.section-heading { margin-bottom: 32px; }
+.product { border-radius: 12px; }
+.product-image { background: radial-gradient(ellipse at center, #fffaf0 0%, #eee0cb 80%); }
+.gallery { gap: clamp(10px, 1.5vw, 22px); }
+.gallery button, .catalogue-card { border-radius: 10px; }
+.catalogue-section { background: #f1e8db; }
+.catalogue-grid { gap: clamp(16px, 2vw, 28px); }
+.catalogue-card { box-shadow: 0 5px 18px rgba(64,42,26,.06); }
+.catalogue-photo { background: #e9dece; }
+.catalogue-copy { padding: clamp(18px, 2vw, 28px); }
+.catalogue-bottom { border-top: 1px solid var(--line); padding-top: 14px; margin-top: auto; }
+.contact-section { padding: clamp(42px, 5vw, 76px) 0; }
+.order-copy input, .order-copy select, .order-copy textarea { border-radius: 6px; min-height: 42px; }
+@media (max-width: 900px) {
+  .wrap, .header-inner { width: calc(100% - 48px); }
+  .site-header .header-inner { height: 76px; }
+  nav { gap: 15px; font-size: 14px; }
+  .collection-copy { width: 60%; padding: 20px; }
+  .collection-copy h2 { font-size: 34px; }
+  .fashion-visual { width: 42%; }
+}
+@media (max-width: 680px) {
+  .wrap, .header-inner { width: calc(100% - 36px); }
+  .site-header .header-inner { height: 70px; }
+  .storefront { padding: 30px 0 36px; }
+  .storefront-intro { gap: 9px; margin-bottom: 22px; }
+  .storefront-intro h1 { font-size: clamp(38px, 9.5vw, 62px); }
+  .storefront-intro p { font-size: 15px; }
+  .collection-grid { grid-template-columns: 1fr; gap: 14px; }
+  .collection-card { min-height: 195px; flex-direction: row; align-items: center; }
+  .collection-copy { width: 55%; padding: 18px; }
+  .collection-copy h2 { font-size: clamp(27px, 7vw, 38px); }
+  .collection-copy p, .collection-link { font-size: 13px; }
+  .collection-index { font-size: 9px; }
+  .collection-link { margin-top: 14px; }
+  .tea-visual { position: absolute; inset: 0; width: 100%; height: 100%; background-size: cover; background-position: center; z-index: -1; }
+  .tea-visual:after { display: block; }
+  .fashion-visual { position: absolute; top: 0; right: 0; bottom: 0; left: auto; width: 44%; height: 100%; z-index: -1; }
+  .fashion-main { object-fit: cover; }
+  .tea-guide, .tea-section, .catalogue-section, .contact-section { padding: 38px 0; }
+  .tea-guide h2 { margin-bottom: 20px; }
+  .guide-card { padding: 22px; }
+  .section-heading { margin-bottom: 22px; }
+  .contact-actions { width: 100%; }
+}
+
+@media (min-width: 681px) and (max-width: 800px) {
+  .menu-toggle { display: block; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: var(--ink); }
+  nav { display: none; position: absolute; top: 76px; left: 0; right: 0; align-items: stretch; padding: 16px 24px; border-bottom: 1px solid var(--line); background: var(--paper); }
+  nav.open { display: flex; flex-direction: column; gap: 8px; }
 }
